@@ -1,0 +1,32 @@
+[
+  {
+    "fp": false,
+    "priority": "High",
+    "recommendation": "Replace MD5 with a secure hashing algorithm, such as SHA-256 or higher"
+  },
+  {
+    "fp": false,
+    "priority": "High",
+    "recommendation": "Properly sanitize the req.body.id and ensure it is not user-controlled to prevent NoSQL injection."
+  },
+  {
+    "fp": false,
+    "priority": "Medium",
+    "recommendation": "Configure cookies with security attributes: `HttpOnly`, `Secure`, `SameSite`."
+  },
+  {
+    "fp": false,
+    "priority": "Medium",
+    "recommendation": "Consider using a safer alternative to eval(), such as JSON.parse() or a proper parsing mechanism."
+  },
+  {
+    "fp": false,
+    "priority": "Medium",
+    "recommendation": "Consider using a secure template engine or implementing input validation to prevent SSTI vulnerabilities. Review the usage of `req` and ensure that user data is properly sanitized before being used in templates."
+  },
+  {
+    "fp": false,
+    "priority": "Medium",
+    "recommendation": "Ensure 'subs' is not externally controlled, or sanitize this data."
+  }
+]

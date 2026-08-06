@@ -1,0 +1,13 @@
+services:
+  ollama:
+    image: ollama/ollama
+    ports:
+      - 11434:11434
+    volumes:
+      - ./ollama-models:/root/.ollama
+    deploy:
+      resources:
+        limits:
+          cpus: "8.0"
+        reservations:
+          cpus: "4.0"

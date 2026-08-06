@@ -1,0 +1,7 @@
+.env
+.venv/
+ollama-models/
+*.bin
+*.sqlite3
+4_RAG/db/chroma_*
+*.pickle
