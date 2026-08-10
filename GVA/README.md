@@ -1,2 +1,0 @@
-# GVA
-Golang vulnerable application

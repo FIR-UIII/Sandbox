@@ -1,3 +1,7 @@
+# Vault Sandbox
+small repo with snippets how vault clients can integrate with vault -> vault_clients/
+how vault can be deployed -> vault_agent/ vault_HA/ vault_PgSQL/
+
 # Installation
 ```
 1. Create a self-signed vault certificate and key with configuration `selfsigned.cfr`
